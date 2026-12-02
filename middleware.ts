@@ -114,6 +114,19 @@ const LEGACY_PREFIX_FALLBACK: Array<[string, string]> = [
   // Archivos WP (tags y autores) → listing general / identidad.
   ['/tag/', '/miradas'],
   ['/author/', '/identidad'],
+  // Prefijos detectados en GSC ronda 4 (404, dic 2026).
+  ['/workshots-ideacion-en-remoto/', '/miradas/workshops/facilitacion-de-workshops-en-tiempos-remotos'],
+  // Específico antes que genérico.
+  [
+    '/productdesign/del-problema-al-poder-del-storytelling-lecciones-de-chema-miranda/',
+    '/miradas/diseno-estrategico/del-problema-al-poder-del-storytelling-lecciones-de-chema-miranda',
+  ],
+  ['/productdesign/', '/miradas/diseno-estrategico'],
+  ['/es/destacados/', '/diseno-de-experiencias'],
+  ['/destacados/', '/diseno-de-experiencias'],
+  // Categoría WP truncada (`/es/user-experience-`), sin sufijo de idioma.
+  ['/es/user-experience-/', '/miradas/ux-research'],
+  ['/user-experience-/', '/miradas/ux-research'],
   // Slug WP renombrado en la migración (no lo recoge ROOT_SLUG_MAP porque el
   // slug-ES actual es '-2'). Override exacto al artículo correcto.
   ['/situated-play-design/', '/miradas/diseno-estrategico/situated-play-design-2'],
