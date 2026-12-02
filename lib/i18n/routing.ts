@@ -154,6 +154,13 @@ export type RouteId = keyof typeof PATHNAMES
    - defaultLocale: el que renderiza sin prefijo
    - localePrefix: 'as-needed' → prefijo solo para CA y EN
    - pathnames: mapeo localizado
+   - localeDetection: false → cada URL sirve siempre su idioma. Sin redirección
+     por `Accept-Language` ni por la cookie NEXT_LOCALE: el cambio de idioma
+     es solo vía LocaleSwitcher. Motivos: (1) Google desaconseja redirigir por
+     idioma del navegador; (2) con detección activa, un artículo ES sin
+     traducción entraba en bucle (ES → /en/… → 308 a ES → /en/…) para
+     visitantes y Googlebot con idioma en/ca — origen de los "Error de
+     redirección" en Search Console (dic 2026).
    ========================================================================== */
 
 export const routing = defineRouting({
@@ -161,6 +168,7 @@ export const routing = defineRouting({
   defaultLocale: DEFAULT_LOCALE,
   localePrefix: 'as-needed',
   pathnames: PATHNAMES,
+  localeDetection: false,
 })
 
 export { PATHNAMES }
