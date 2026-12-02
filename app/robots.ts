@@ -68,13 +68,13 @@ export default function robots(): MetadataRoute.Robots {
         userAgent: '*',
         allow: '/',
         // Evitar indexar las rutas de API
-        disallow: ['/api/', '/clientes'],
+        disallow: ['/api/'],
       },
       {
         // Misma política para todos los agentes de IA, declarada por nombre.
         userAgent: AI_USER_AGENTS,
         allow: '/',
-        disallow: ['/api/', '/clientes'],
+        disallow: ['/api/'],
       },
     ],
     sitemap: `${SITE_CONFIG.baseUrl}/sitemap.xml`,
