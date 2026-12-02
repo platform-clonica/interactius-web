@@ -221,17 +221,17 @@ export default async function ArticlePage({ params }: PageProps) {
   const resolved = resolveArticleForLocale(sub, slug, locale)
   if (!resolved) {
     // Caso final auto-cura: el slug es localizedSlug de OTRA locale. Pasa
-    // cuando el LocaleSwitcher click salta entre CA↔EN preservando el slug
+    // cuando el LocaleSwitcher click salta entre locales preservando el slug
     // de la locale origen. Redirigimos al slug-locale correcto de la actual.
-    if (locale !== 'es') {
-      const cross = getMiradaByLocalizedSlugAnyLocale(sub, slug)
-      if (cross) {
-        permanentRedirect(
-          localizedPath('/miradas/[parentOrSub]/[slug]', locale, {
-            params: { parentOrSub, slug: cross.slugByLocale[locale] },
-          }),
-        )
-      }
+    // Incluye ES: Google tenía indexadas URLs `/miradas/<cat>/<slug-ca|en>`
+    // que daban 404 (GSC, dic 2026).
+    const cross = getMiradaByLocalizedSlugAnyLocale(sub, slug)
+    if (cross) {
+      permanentRedirect(
+        localizedPath('/miradas/[parentOrSub]/[slug]', locale, {
+          params: { parentOrSub, slug: cross.slugByLocale[locale] },
+        }),
+      )
     }
     notFound()
   }

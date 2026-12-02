@@ -9,6 +9,7 @@ import { usePageCurtainStore } from '@/lib/store/curtain'
 import { useFocusTrap } from '@/components/motion/useFocusTrap'
 import { getReducedMotion } from '@/components/motion/useReducedMotion'
 import { LocaleSwitcher } from '@/components/layout/LocaleSwitcher'
+import type { ArticleSlugMap } from '@/lib/content/miradas'
 import { Logo } from '@/components/ui/Logo'
 // gsap se importa lazy dentro del useEffect para no engrosar el bundle del layout.
 
@@ -67,7 +68,7 @@ function isItemActive(itemRoute: string, pathname: string): boolean {
    MenuOverlay
    ========================================================================== */
 
-export function MenuOverlay() {
+export function MenuOverlay({ articleSlugs }: { articleSlugs: ArticleSlugMap }) {
   const t = useTranslations()
   const router = useRouter()
   const pathname = usePathname()
@@ -481,7 +482,7 @@ export function MenuOverlay() {
         className="absolute bottom-[var(--grid-margin)] right-[var(--grid-margin)] z-10
                    lg:bottom-[30px] lg:right-[calc(50vw+30px)]"
       >
-        <LocaleSwitcher className="pointer-events-auto" />
+        <LocaleSwitcher className="pointer-events-auto" articleSlugs={articleSlugs} />
       </div>
 
       {/* Logo home — mobile/tablet only. Top-right del panel a la altura de la

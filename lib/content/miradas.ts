@@ -176,6 +176,25 @@ export function getAllMiradas(): MiradaMeta[] {
 }
 
 /**
+ * Slugs por locale de los artículos con slug traducido, indexados por
+ * `${cat}:${slug}` para CADA slug (ES, CA y EN). Lo usa el LocaleSwitcher
+ * (client) para enlazar al slug correcto del idioma destino: sin esto, el
+ * enlace mantenía el slug de la locale actual y daba 404 (GSC, dic 2026).
+ * Los artículos sin traducción no entran: su slug es el mismo en todas.
+ */
+export type ArticleSlugMap = Record<string, Record<Locale, string>>
+
+export function getArticleSlugMap(): ArticleSlugMap {
+  const map: ArticleSlugMap = {}
+  for (const m of getAllMiradas()) {
+    const slugs = Object.values(m.slugByLocale)
+    if (slugs.every((s) => s === m.slug)) continue
+    for (const s of slugs) map[`${m.cat}:${s}`] = m.slugByLocale
+  }
+  return map
+}
+
+/**
  * Devuelve el artículo para la locale dada usando el **slug-ES canónico**
  * (que es el nombre del archivo MDX en cualquiera de las locales).
  * Si `locale !== 'es'` y existe `{locale}/{cat}/{slug}.mdx`, devuelve esa

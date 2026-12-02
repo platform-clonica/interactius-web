@@ -6,6 +6,7 @@ import { FooterObserver } from '@/components/layout/FooterObserver'
 import { PageTransition } from '@/components/layout/PageTransition'
 import { ScrollLockHealer } from '@/components/layout/ScrollLockHealer'
 import { ConsentMount } from '@/components/consent/ConsentMount'
+import { getArticleSlugMap } from '@/lib/content/miradas'
 
 /* ==========================================================================
    MainLayout — chrome completo (Sidebar, Header, MenuOverlay, Footer)
@@ -24,7 +25,7 @@ export default function MainLayout({
     <>
       <Sidebar />
       <Header />
-      <MenuOverlay />
+      <MenuOverlay articleSlugs={getArticleSlugMap()} />
       <ScrollLockHealer />
 
       <PageTransition>
