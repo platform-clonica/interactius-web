@@ -27,8 +27,11 @@ function shuffle<T>(arr: readonly T[]): T[] {
    ========================================================================== */
 
 // 3 vertical bands, distribuidas en orden 1→2→3 con leve variación de y por
-// banda para mantener el feel scattered. 29 slots = 29 miembros; cada uno
+// banda para mantener el feel scattered. Un slot por miembro: cada uno
 // renderiza con la foto correspondiente del array `team` (barajado en mount).
+// Si hay menos slots que personas en TEAM, las que sobran no salen nunca:
+// al añadir a alguien, añade también un slot (x = anterior + 280, alternando
+// banda) — REEL_WIDTH se recalcula solo.
 const SLOTS: { y: number; x: number }[] = [
   { y: 12, x: 0 },     { y: 45, x: 280 },   { y: 64, x: 560 },
   { y: 8,  x: 840 },   { y: 48, x: 1120 },  { y: 68, x: 1400 },
@@ -39,10 +42,12 @@ const SLOTS: { y: number; x: number }[] = [
   { y: 15, x: 5040 },  { y: 43, x: 5320 },  { y: 65, x: 5600 },
   { y: 11, x: 5880 },  { y: 47, x: 6160 },  { y: 64, x: 6440 },
   { y: 13, x: 6720 },  { y: 44, x: 7000 },  { y: 66, x: 7280 },
-  { y: 17, x: 7560 },  { y: 48, x: 7840 },
+  { y: 17, x: 7560 },  { y: 48, x: 7840 },  { y: 64, x: 8120 },
+  { y: 12, x: 8400 },  { y: 46, x: 8680 },
 ]
 
-const REEL_WIDTH = 8120 // 280px × 29 slots
+const SLOT_STEP = 280 // px entre slots consecutivos
+const REEL_WIDTH = SLOT_STEP * SLOTS.length
 const DRIFT_SPEED = 130 // px per second — same velocity for entry and drift
 const PHOTO_W = 200     // px — reference for wrap calculation
 
@@ -444,7 +449,7 @@ export function IdentidadGente() {
                 ref={(el) => { photoItemsRef.current[i] = el }}
                 onPointerEnter={handlePhotoEnter}
                 onPointerLeave={handlePhotoLeave}
-                className="group absolute w-[clamp(160px,13vw,210px)] aspect-square will-change-transform"
+                className="group absolute w-[clamp(160px,13vw,210px)] aspect-square will-change-transform hover:z-10"
                 style={{
                   top: `${slot.y}%`,
                   left: 0,
@@ -467,24 +472,27 @@ export function IdentidadGente() {
                       ;(e.target as HTMLImageElement).src = '/identidad/team.jpg'
                     }}
                   />
-                  {/* Labels — bottom-left dentro de la imagen. Reveal lateral
-                      cubic-bezier(.16,1,.3,1) en hover, inverso al salir
-                      (clip-path canónico). */}
-                  <div
-                    data-photo-labels
-                    className="absolute bottom-0 left-0 flex flex-col pointer-events-none"
-                    style={{ clipPath: 'inset(0 100% 0 0)' }}
-                  >
-                    <div className="bg-warm-light px-[6px] py-[2px] self-start">
-                      <p className="font-mono text-micro text-fg leading-[1.4] whitespace-nowrap">
-                        {member.role}
-                      </p>
-                    </div>
-                    <div className="bg-warm-light px-[6px] py-[2px] self-start">
-                      <p className="font-serif font-light text-[clamp(16px,1.5vw,22px)] text-fg leading-none whitespace-nowrap">
-                        {member.name}
-                      </p>
-                    </div>
+                </div>
+                {/* Labels — bottom-left sobre la imagen. Van fuera del wrapper
+                    con overflow-hidden para que un rol o nombre más largo que
+                    la foto (p. ej. "Head of Design Strategy") sobresalga por
+                    la derecha en vez de cortarse. Reveal lateral
+                    cubic-bezier(.16,1,.3,1) en hover, inverso al salir
+                    (clip-path canónico). */}
+                <div
+                  data-photo-labels
+                  className="absolute bottom-0 left-0 z-[1] flex flex-col pointer-events-none"
+                  style={{ clipPath: 'inset(0 100% 0 0)' }}
+                >
+                  <div className="bg-warm-light px-[6px] py-[2px] self-start">
+                    <p className="font-mono text-micro text-fg leading-[1.4] whitespace-nowrap">
+                      {member.role}
+                    </p>
+                  </div>
+                  <div className="bg-warm-light px-[6px] py-[2px] self-start">
+                    <p className="font-serif font-light text-[clamp(16px,1.5vw,22px)] text-fg leading-none whitespace-nowrap">
+                      {member.name}
+                    </p>
                   </div>
                 </div>
               </div>
