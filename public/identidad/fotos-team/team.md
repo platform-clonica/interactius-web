@@ -3,6 +3,7 @@ Alejandro Madeira - Project Manager - Ale.webp
 Aleix Martí - Front-end Developer - Aleix.webp
 Alex Cuadrado - Product Designer - Alex.webp
 Alexandra Tresaco - Product Designer - Alexandra.webp
+Álvaro Morales - Product Designer - Alvaro.webp
 Berta Abad - Graphic Designer - Berta.webp
 Carlos Ruiz - CEO / Cofounder - Carlos.webp
 Diana Yuste - UI Designer - Diana.webp
@@ -14,6 +15,7 @@ Francesc Tuset - Product Designer - Francesc.webp
 Isaac Jordana - Product Designer - Isaac.webp
 Joha Orellana - Design Strategist - Joha.webp
 Josep Blanco - CFO / Cofounder - Josep.webp
+Leire Lasa - Design Strategist - Leire.webp
 Lucho Dominguez - AI Specialist - Lucho.webp
 Marcela Arreaga - Design Strategist - Marcela.webp
 María Najarro - Head of Design Strategy - Maria.webp
