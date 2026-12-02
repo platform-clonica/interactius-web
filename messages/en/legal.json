@@ -45,7 +45,12 @@
           {
             "title": "3. Data retention period",
             "paragraphs": [
-              "Your data will be kept indefinitely. If you would like them deleted earlier, please request it by exercising your right to erasure. Likewise, data that must be stored for legal reasons for the time needed to comply with specific regulations will be blocked and will only be available to the relevant public authority."
+              "We keep your data for the periods set out in the privacy policy, listed below. You can request their early erasure by exercising your right to erasure. Data that must be kept for legal reasons for the time needed to comply with specific regulations will be blocked and will only be available to the relevant public authority."
+            ],
+            "list": [
+              "Aggregated data: kept indefinitely.",
+              "Requests made through the contact form: 10 years or until you request their erasure, plus any period required by law.",
+              "Newsletter subscribers: from subscription until unsubscription."
             ]
           },
           {
@@ -116,7 +121,7 @@
           {
             "title": "Website and hosting",
             "paragraphs": [
-              "Interactius uses SSL TLS v1.2 encryption to ensure the secure transmission of data through the contact forms, hosted on SiteGround Spain servers.",
+              "Interactius uses TLS encryption (version 1.2 or higher) to ensure the secure transmission of data. The website is hosted on Netlify, and the contact and subscription forms are managed through HubSpot.",
               "Data collected through the website: your IP address is used to verify the origin of the message, prevent spam and detect irregularities. Data relating to your internet service provider (ISP) are collected. You may provide data by email or through other contact methods."
             ]
           },
@@ -204,7 +209,6 @@
       {
         "title": "What happens if I disable cookies?",
         "list": [
-          "You will not be able to share content on Facebook, Twitter or other social networks.",
           "The website will not be able to analyse visitors and traffic, which reduces its competitiveness."
         ]
       },
@@ -229,10 +233,7 @@
         "title": "Third-party cookies used",
         "intro": "Interactius shares anonymised or aggregated information with advertisers, sponsors or auditors to improve its services. The site measures traffic using solutions that may use cookies or web beacons. Currently:",
         "list": [
-          "Google Analytics — statistical reports on traffic, total audience and audience by campaign.",
-          "Hotjar — statistical reports and usage recordings, pages visited, browsing time and browser data.",
-          "Social media cookies: LinkedIn, Twitter, Instagram (in accordance with their respective policies).",
-          "Google Maps (in accordance with its privacy and cookie policy)."
+          "Google Analytics — statistical reports on traffic, total audience and audience by campaign. It is only activated if you accept analytics cookies."
         ]
       },
       {
@@ -302,7 +303,7 @@
         "paragraphs": [
           "These terms are governed by Spanish law. Consumers may use the Consumer Arbitration System (Sistema Arbitral de Consumo) to resolve disputes, except those requiring a professional licence.",
           "Consumers in the EU may use the European online dispute resolution platform: http://ec.europa.eu/consumers/odr/",
-          "Non-consumer users agree to submit to the jurisdiction of the courts of Madrid."
+          "Non-consumer users agree to submit to the jurisdiction of the courts of Barcelona."
         ]
       },
       {

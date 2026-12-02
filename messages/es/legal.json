@@ -45,7 +45,12 @@
           {
             "title": "3. Plazo de conservación de los datos",
             "paragraphs": [
-              "Sus datos serán conservados por un plazo indefinido. En el caso que requiera su eliminación de forma anticipada, solicítelo mediante el ejercicio del derecho de supresión. Asimismo, los datos que por motivos legales deban ser almacenados durante un tiempo necesario para cumplir normas específicas, serán bloqueados y únicamente estarán a disposición de la autoridad pública correspondiente."
+              "Conservamos tus datos durante los plazos que establece la política de privacidad, detallados a continuación. Puedes solicitar su supresión anticipada ejerciendo el derecho de supresión. Los datos que por motivos legales deban conservarse durante el tiempo necesario para cumplir normas específicas quedarán bloqueados y únicamente estarán a disposición de la autoridad pública correspondiente."
+            ],
+            "list": [
+              "Datos agregados: se conservan de forma indefinida.",
+              "Solicitudes a través del formulario de contacto: 10 años o hasta que solicites su supresión, así como el tiempo legalmente exigible.",
+              "Suscriptores a la newsletter: desde la suscripción hasta la baja."
             ]
           },
           {
@@ -110,7 +115,7 @@
           {
             "title": "Web y hosting",
             "paragraphs": [
-              "Interactius utiliza encriptación SSL TLS v.1.2 para garantizar la transmisión segura de los datos a través de los formularios de contacto, alojados en los servidores de SiteGround España.",
+              "Interactius utiliza cifrado TLS (versión 1.2 o superior) para garantizar la transmisión segura de los datos. La web está alojada en Netlify y los formularios de contacto y de suscripción se gestionan a través de HubSpot.",
               "Datos recogidos a través de la web: tu dirección IP se utiliza para verificar el origen del mensaje, prevenir spam y detectar irregularidades. Se recogen datos relativos a tu proveedor de internet (ISP). Puedes facilitar datos a través del email u otros métodos de contacto."
             ]
           },
@@ -192,7 +197,6 @@
       {
         "title": "¿Qué pasa si desactivo las cookies?",
         "list": [
-          "No podrás compartir contenidos en Facebook, Twitter u otras redes sociales.",
           "La web no podrá realizar analíticas sobre visitantes y tráfico, lo que reduce su competitividad."
         ]
       },
@@ -217,10 +221,7 @@
         "title": "Cookies de terceros utilizadas",
         "intro": "Interactius comparte información anonimizada o agregada con anunciantes, patrocinadores o auditores para mejorar los servicios. El sitio mide el tráfico mediante soluciones que pueden emplear cookies o web beacons. Actualmente:",
         "list": [
-          "Google Analytics — informes estadísticos sobre tráfico, audiencia total y audiencia por campaña.",
-          "Hotjar — informes estadísticos y vídeos de uso, páginas visitadas, tiempo de navegación y datos del navegador.",
-          "Cookies de redes sociales: LinkedIn, Twitter, Instagram (según sus respectivas políticas).",
-          "Google Maps (según su política de privacidad y cookies)."
+          "Google Analytics — informes estadísticos sobre tráfico, audiencia total y audiencia por campaña. Solo se activa si aceptas las cookies de analítica."
         ]
       },
       {
@@ -284,7 +285,7 @@
         "paragraphs": [
           "Estos términos se rigen por la legislación española. Los consumidores pueden acudir al Sistema Arbitral de Consumo para la resolución de disputas, salvo aquellas que requieran licencia profesional.",
           "Los consumidores en la UE pueden utilizar la plataforma europea de resolución de litigios en línea: http://ec.europa.eu/consumers/odr/",
-          "Los usuarios no consumidores aceptan someterse a la jurisdicción de los tribunales de Madrid."
+          "Los usuarios no consumidores aceptan someterse a la jurisdicción de los tribunales de Barcelona."
         ]
       },
       {

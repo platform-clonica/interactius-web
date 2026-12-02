@@ -45,7 +45,12 @@
           {
             "title": "3. Termini de conservació de les dades",
             "paragraphs": [
-              "Les vostres dades es conservaran per un termini indefinit. Si en voleu l'eliminació anticipada, sol·liciteu-la exercint el dret de supressió. Així mateix, les dades que per motius legals s'hagin d'emmagatzemar durant el temps necessari per complir normes específiques quedaran bloquejades i només estaran a disposició de l'autoritat pública corresponent."
+              "Conservem les teves dades durant els terminis que estableix la política de privacitat, detallats a continuació. Pots sol·licitar-ne la supressió anticipada exercint el dret de supressió. Les dades que per motius legals s'hagin de conservar durant el temps necessari per complir normes específiques quedaran bloquejades i només estaran a disposició de l'autoritat pública corresponent."
+            ],
+            "list": [
+              "Dades agregades: es conserven de manera indefinida.",
+              "Sol·licituds a través del formulari de contacte: 10 anys o fins que en sol·licitis la supressió, així com el temps legalment exigible.",
+              "Subscriptors del butlletí: des de la subscripció fins a la baixa."
             ]
           },
           {
@@ -116,7 +121,7 @@
           {
             "title": "Web i allotjament",
             "paragraphs": [
-              "Interactius utilitza xifratge SSL TLS v.1.2 per garantir la transmissió segura de les dades a través dels formularis de contacte, allotjats als servidors de SiteGround Espanya.",
+              "Interactius utilitza xifratge TLS (versió 1.2 o superior) per garantir la transmissió segura de les dades. El web està allotjat a Netlify i els formularis de contacte i de subscripció es gestionen a través de HubSpot.",
               "Dades recollides a través del web: la teva adreça IP s'utilitza per verificar l'origen del missatge, prevenir el correu brossa i detectar irregularitats. Es recullen dades relatives al teu proveïdor d'internet (ISP). Pots facilitar dades per correu electrònic o per altres mitjans de contacte."
             ]
           },
@@ -204,7 +209,6 @@
       {
         "title": "Què passa si desactivo les galetes?",
         "list": [
-          "No podràs compartir continguts a Facebook, Twitter o altres xarxes socials.",
           "El web no podrà fer analítiques sobre els visitants i el trànsit, cosa que en redueix la competitivitat."
         ]
       },
@@ -229,10 +233,7 @@
         "title": "Galetes de tercers utilitzades",
         "intro": "Interactius comparteix informació anonimitzada o agregada amb anunciants, patrocinadors o auditors per millorar els serveis. El lloc mesura el trànsit mitjançant solucions que poden fer servir galetes o web beacons. Actualment:",
         "list": [
-          "Google Analytics — informes estadístics sobre el trànsit, l'audiència total i l'audiència per campanya.",
-          "Hotjar — informes estadístics i vídeos d'ús, pàgines visitades, temps de navegació i dades del navegador.",
-          "Galetes de xarxes socials: LinkedIn, Twitter i Instagram (segons les seves polítiques respectives).",
-          "Google Maps (segons la seva política de privacitat i galetes)."
+          "Google Analytics — informes estadístics sobre el trànsit, l'audiència total i l'audiència per campanya. Només s'activa si acceptes les galetes d'analítica."
         ]
       },
       {
@@ -302,7 +303,7 @@
         "paragraphs": [
           "Aquests termes es regeixen per la legislació espanyola. Els consumidors poden acudir al Sistema Arbitral de Consum per a la resolució de disputes, excepte les que requereixin llicència professional.",
           "Els consumidors de la UE poden utilitzar la plataforma europea de resolució de litigis en línia: http://ec.europa.eu/consumers/odr/",
-          "Els usuaris no consumidors accepten sotmetre's a la jurisdicció dels tribunals de Madrid."
+          "Els usuaris no consumidors accepten sotmetre's a la jurisdicció dels tribunals de Barcelona."
         ]
       },
       {
