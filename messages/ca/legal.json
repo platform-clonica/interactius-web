@@ -1,351 +1,375 @@
 {
   "avisoLegal": {
-    "title": "Aviso legal",
+    "title": "Avís legal",
     "intro": [
-      "Todos los derechos de la propiedad industrial e intelectual del sitio web www.interactius.com y de sus contenidos (texto, imágenes, sonidos, audio, vídeo, diseño, creatividad, software) pertenecen a Happy User Experiences, S.L., o en su caso, a terceras personas.",
-      "El usuario puede visualizar todos los elementos, imprimirlos, copiarlos y almacenarlos en el disco duro de su ordenador o en cualquier otro apoyo físico siempre que sea, única y exclusivamente, para uso personal y privado, quedando en consecuencia, terminantemente prohibido su uso con finalidades comerciales, su distribución, modificación, alteración o descompilación.",
-      "El usuario se compromete a hacer un uso adecuado de los contenidos y servicios que Happy User Experiences, S.L. ofrece en su sitio web y a no emplearlos para incurrir en actividades ilícitas o contrarias a la buena fe y al ordenamiento legal; difundir contenidos o propaganda de carácter racista, xenófobo, pornográfico-ilegal, de apología del terrorismo o atentatorio contra los derechos humanos; provocar daños en los sistemas físicos y lógicos de Happy User Experiences, S.L., de sus proveedores o de terceras personas, introducir o difundir en la red virus informáticos o cualesquier otros sistemas físicos o lógicos que sean susceptibles de provocar los daños anteriormente mencionados.",
-      "Happy User Experiences, S.L. se reserva el derecho de efectuar sin previo aviso las modificaciones que considere oportunas en su sitio web, pudiendo cambiar, suprimir o añadir tanto los contenidos y servicios que presta como la forma en la cual éstos aparezcan presentados o localizados.",
-      "Happy User Experiences, S.L. perseguirá el incumplimiento de las anteriores condiciones así como cualquier utilización indebida de los contenidos presentados en su sitio web ejerciendo todas las acciones civiles y penales que les puedan corresponder en derecho.",
-      "En relación a los servicios a disposición de los usuarios a través de registro previo, todos los datos se mantienen en la más estricta privacidad de acuerdo con la legislación vigente. Happy User Experiences, S.L. cumple esta legislación respecto a la protección de datos personales de sus suscriptores y los mantienen en la más estricta confidencialidad de acuerdo con lo dispuesto en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD)."
+      "Tots els drets de propietat industrial i intel·lectual del lloc web www.interactius.com i dels seus continguts (text, imatges, sons, àudio, vídeo, disseny, creativitat, programari) pertanyen a Happy User Experiences, S.L. o, si escau, a terceres persones.",
+      "L'usuari pot visualitzar tots els elements, imprimir-los, copiar-los i emmagatzemar-los al disc dur del seu ordinador o en qualsevol altre suport físic sempre que sigui, única i exclusivament, per a ús personal i privat. Queda, per tant, terminantment prohibit utilitzar-los amb finalitats comercials, distribuir-los, modificar-los, alterar-los o descompilar-los.",
+      "L'usuari es compromet a fer un ús adequat dels continguts i serveis que Happy User Experiences, S.L. ofereix al seu lloc web i a no emprar-los per incórrer en activitats il·lícites o contràries a la bona fe i a l'ordenament jurídic; difondre continguts o propaganda de caràcter racista, xenòfob, pornogràfic il·legal, d'apologia del terrorisme o que atemptin contra els drets humans; provocar danys en els sistemes físics i lògics de Happy User Experiences, S.L., dels seus proveïdors o de terceres persones; ni introduir o difondre a la xarxa virus informàtics o qualssevol altres sistemes físics o lògics que puguin provocar els danys esmentats.",
+      "Happy User Experiences, S.L. es reserva el dret d'efectuar sense avís previ les modificacions que consideri oportunes al seu lloc web, i pot canviar, suprimir o afegir tant els continguts i serveis que ofereix com la manera en què es presenten o s'hi accedeix.",
+      "Happy User Experiences, S.L. perseguirà l'incompliment de les condicions anteriors, així com qualsevol ús indegut dels continguts presentats al seu lloc web, i exercirà totes les accions civils i penals que li puguin correspondre en dret.",
+      "Pel que fa als serveis a disposició dels usuaris mitjançant registre previ, totes les dades es mantenen amb la màxima privacitat d'acord amb la legislació vigent. Happy User Experiences, S.L. compleix aquesta legislació pel que fa a la protecció de les dades personals dels seus subscriptors i les manté amb la màxima confidencialitat d'acord amb el que disposa la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals (LOPDGDD)."
     ],
     "sections": [
       {
-        "title": "Titular de la web",
+        "title": "Titular del web",
         "subsections": [
           {
-            "title": "1. Datos relativos al Responsable",
+            "title": "1. Dades relatives al responsable",
             "list": [
-              "Entidad: HAPPY USER EXPERIENCES, S.L.",
-              "CIF de la entidad: B65914848",
-              "Dirección de la entidad: C/ Bellavista, 18 — 08310 Argentona",
-              "Email de la entidad: admin@interactius.com",
-              "Responsable del tratamiento: Josep Maria Blanco del Prado",
-              "Teléfono del Responsable del tratamiento: 622 130 497",
-              "Dirección email del Responsable del tratamiento: admin@interactius.com"
+              "Entitat: HAPPY USER EXPERIENCES, S.L.",
+              "CIF de l'entitat: B65914848",
+              "Adreça de l'entitat: C/ Bellavista, 18 — 08310 Argentona",
+              "Correu electrònic de l'entitat: admin@interactius.com",
+              "Responsable del tractament: Josep Maria Blanco del Prado",
+              "Telèfon del responsable del tractament: 622 130 497",
+              "Adreça de correu electrònic del responsable del tractament: admin@interactius.com"
             ]
           },
           {
-            "title": "2. Finalidad del sitio web",
+            "title": "2. Finalitat del lloc web",
             "list": [
-              "Información del equipo, servicios y proyectos realizados por Interactius.",
-              "Recibir solicitudes de contacto.",
-              "Envío de información comercial a través de correo electrónico.",
-              "Prestarles un servicio.",
-              "Realizar un proceso de selección de personal en función de las capacidades, aptitudes y otros datos de interés incluidos en el currículum.",
-              "Recepción de la prestación de un servicio.",
-              "Servicio postventa y fidelización.",
-              "Encuestas online y presenciales.",
-              "Entrevistas online.",
-              "Realización de encuestas.",
-              "Tests de usabilidad online y presenciales.",
-              "Reuniones online y presenciales."
+              "Informació sobre l'equip, els serveis i els projectes realitzats per Interactius.",
+              "Rebre sol·licituds de contacte.",
+              "Enviament d'informació comercial per correu electrònic.",
+              "Prestar-vos un servei.",
+              "Dur a terme processos de selecció de personal en funció de les capacitats, les aptituds i altres dades d'interès incloses al currículum.",
+              "Recepció de la prestació d'un servei.",
+              "Servei postvenda i fidelització.",
+              "Enquestes en línia i presencials.",
+              "Entrevistes en línia.",
+              "Realització d'enquestes.",
+              "Tests d'usabilitat en línia i presencials.",
+              "Reunions en línia i presencials."
             ]
           },
           {
-            "title": "3. Plazo de conservación de los datos",
+            "title": "3. Termini de conservació de les dades",
             "paragraphs": [
-              "Sus datos serán conservados por un plazo indefinido. En el caso que requiera su eliminación de forma anticipada, solicítelo mediante el ejercicio del derecho de supresión. Asimismo, los datos que por motivos legales deban ser almacenados durante un tiempo necesario para cumplir normas específicas, serán bloqueados y únicamente estarán a disposición de la autoridad pública correspondiente."
+              "Les vostres dades es conservaran per un termini indefinit. Si en voleu l'eliminació anticipada, sol·liciteu-la exercint el dret de supressió. Així mateix, les dades que per motius legals s'hagin d'emmagatzemar durant el temps necessari per complir normes específiques quedaran bloquejades i només estaran a disposició de l'autoritat pública corresponent."
             ]
           },
           {
-            "title": "4. Legitimación",
+            "title": "4. Legitimació",
             "paragraphs": [
-              "La base legal para el tratamiento de tus datos radica en el consentimiento inequívoco."
+              "La base legal per al tractament de les teves dades és el consentiment inequívoc."
             ]
           },
           {
-            "title": "5. Destinatarios",
-            "intro": "Sus datos personales serán comunicados a terceros en los siguientes supuestos:",
+            "title": "5. Destinataris",
+            "intro": "Les vostres dades personals es comunicaran a tercers en els supòsits següents:",
             "list": [
-              "Entidades de publicidad y marketing.",
-              "Entidades informáticas de mantenimiento de software y hardware.",
-              "Mantenimiento de sistemas y almacenamiento de datos.",
-              "Servicio de gestión de dominios y hosting web."
+              "Entitats de publicitat i màrqueting.",
+              "Entitats informàtiques de manteniment de programari i maquinari.",
+              "Manteniment de sistemes i emmagatzematge de dades.",
+              "Servei de gestió de dominis i allotjament web."
             ]
           }
+        ]
+      },
+      {
+        "title": "Versió que preval",
+        "paragraphs": [
+          "Aquest text és una traducció de l'original en castellà. En cas de discrepància entre totes dues versions, preval la versió en castellà."
         ]
       }
     ]
   },
   "privacidad": {
-    "title": "Política de Privacidad",
+    "title": "Política de privacitat",
     "sections": [
       {
-        "title": "Protección de datos personales",
+        "title": "Protecció de dades personals",
         "paragraphs": [
-          "Tienes derecho a obtener confirmación sobre si Happy User Experiences, S.L. está tratando tus datos personales y a acceder a esa información.",
-          "Puedes solicitar la rectificación de los datos inexactos o, en su caso, su supresión cuando, entre otros motivos, los datos ya no sean necesarios para los fines que fueron recogidos. En determinadas circunstancias, podrás solicitar la limitación del tratamiento, en cuyo caso únicamente los conservaremos para el ejercicio o la defensa de reclamaciones.",
-          "Por motivos relacionados con tu situación particular podrás oponerte al tratamiento de tus datos. Tienes derecho a la portabilidad de tus datos y a retirar el consentimiento en cualquier momento, sin que ello afecte a la licitud del tratamiento basado en el consentimiento previo a su retirada."
+          "Tens dret a obtenir confirmació sobre si Happy User Experiences, S.L. està tractant les teves dades personals i a accedir a aquesta informació.",
+          "Pots sol·licitar la rectificació de les dades inexactes o, si escau, la seva supressió quan, entre altres motius, les dades ja no siguin necessàries per a les finalitats per a les quals es van recollir. En determinades circumstàncies, podràs sol·licitar la limitació del tractament; en aquest cas, només les conservarem per a l'exercici o la defensa de reclamacions.",
+          "Per motius relacionats amb la teva situació particular, podràs oposar-te al tractament de les teves dades. Tens dret a la portabilitat de les teves dades i a retirar el consentiment en qualsevol moment, sense que això afecti la licitud del tractament basat en el consentiment previ a la seva retirada."
         ]
       },
       {
-        "title": "Plazos de conservación",
+        "title": "Terminis de conservació",
         "list": [
-          "Datos agregados: se conservan de forma indefinida.",
-          "Solicitudes a través del formulario de contacto: 10 años o hasta que solicites su supresión, así como el tiempo legalmente exigible.",
-          "Suscriptores a la newsletter: desde la suscripción hasta la baja."
+          "Dades agregades: es conserven de manera indefinida.",
+          "Sol·licituds a través del formulari de contacte: 10 anys o fins que en sol·licitis la supressió, així com el temps legalment exigible.",
+          "Subscriptors del butlletí: des de la subscripció fins a la baixa."
         ]
       },
       {
-        "title": "Confidencialidad y seguridad de los datos",
+        "title": "Confidencialitat i seguretat de les dades",
         "paragraphs": [
-          "Happy User Experiences, S.L. se compromete a respetar la confidencialidad de los datos personales y a utilizarlos únicamente para los fines previstos. La empresa implanta las medidas necesarias para evitar su alteración, pérdida, acceso no autorizado o tratamiento, conforme al Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 2016 (RGPD) y a la Ley Orgánica 3/2018, de 5 de diciembre.",
-          "El usuario garantiza que los datos personales facilitados son veraces y se hace responsable de comunicar cualquier modificación. Será el único responsable de cualquier daño o perjuicio, directo o indirecto, que pudiera ocasionar a la empresa o a cualquier tercero a causa de la cumplimentación del formulario con datos falsos, inexactos o incompletos."
+          "Happy User Experiences, S.L. es compromet a respectar la confidencialitat de les dades personals i a utilitzar-les únicament per a les finalitats previstes. L'empresa aplica les mesures necessàries per evitar-ne l'alteració, la pèrdua, l'accés no autoritzat o el tractament, d'acord amb el Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016 (RGPD), i la Llei orgànica 3/2018, de 5 de desembre.",
+          "L'usuari garanteix que les dades personals facilitades són veraces i es fa responsable de comunicar-ne qualsevol modificació. Serà l'únic responsable de qualsevol dany o perjudici, directe o indirecte, que pugui ocasionar a l'empresa o a qualsevol tercer a causa d'emplenar el formulari amb dades falses, inexactes o incompletes."
         ]
       },
       {
-        "title": "Brechas de seguridad",
+        "title": "Bretxes de seguretat",
         "paragraphs": [
-          "Interactius dispone de las medidas de seguridad razonablemente adecuadas para detectar la existencia de virus, ataques de fuerza bruta o inyecciones de código. No obstante, las medidas de seguridad en internet no son enteramente fiables, por lo que Interactius no puede garantizar la inexistencia de elementos maliciosos que puedan dañar el sistema del usuario.",
-          "En caso de detectar alguna brecha, Interactius se compromete a informar a los usuarios afectados en el plazo máximo de 72 horas."
+          "Interactius disposa de mesures de seguretat raonablement adequades per detectar l'existència de virus, atacs de força bruta o injeccions de codi. No obstant això, les mesures de seguretat a internet no són del tot fiables, de manera que Interactius no pot garantir la inexistència d'elements maliciosos que puguin danyar el sistema de l'usuari.",
+          "En cas de detectar alguna bretxa, Interactius es compromet a informar els usuaris afectats en un termini màxim de 72 hores."
         ]
       },
       {
-        "title": "Información que recopilamos y sus usos",
+        "title": "Informació que recopilem i els seus usos",
         "paragraphs": [
-          "Todos los productos y servicios ofrecidos en Interactius requieren del consentimiento previo del usuario para el tratamiento de sus datos."
+          "Tots els productes i serveis oferts a Interactius requereixen el consentiment previ de l'usuari per al tractament de les seves dades."
         ],
         "subsections": [
           {
-            "title": "Web y hosting",
+            "title": "Web i allotjament",
             "paragraphs": [
-              "Interactius utiliza encriptación SSL TLS v.1.2 para garantizar la transmisión segura de los datos a través de los formularios de contacto, alojados en los servidores de SiteGround España.",
-              "Datos recogidos a través de la web: tu dirección IP se utiliza para verificar el origen del mensaje, prevenir spam y detectar irregularidades. Se recogen datos relativos a tu proveedor de internet (ISP). Puedes facilitar datos a través del email u otros métodos de contacto."
+              "Interactius utilitza xifratge SSL TLS v.1.2 per garantir la transmissió segura de les dades a través dels formularis de contacte, allotjats als servidors de SiteGround Espanya.",
+              "Dades recollides a través del web: la teva adreça IP s'utilitza per verificar l'origen del missatge, prevenir el correu brossa i detectar irregularitats. Es recullen dades relatives al teu proveïdor d'internet (ISP). Pots facilitar dades per correu electrònic o per altres mitjans de contacte."
             ]
           },
           {
-            "title": "Newsletter",
+            "title": "Butlletí",
             "paragraphs": [
-              "Interactius utiliza el servicio de newsletter de Hubspot, que almacena email, nombre y confirmación de suscripción en la base de datos. Puedes darte de baja en cualquier momento mediante el enlace incluido al final de cada email."
+              "Interactius utilitza el servei de butlletí de HubSpot, que emmagatzema el correu electrònic, el nom i la confirmació de subscripció a la base de dades. Pots donar-te de baixa en qualsevol moment mitjançant l'enllaç inclòs al final de cada correu."
             ]
           },
           {
-            "title": "Email",
+            "title": "Correu electrònic",
             "paragraphs": [
-              "Los servicios de email son provistos por Google Inc. a través de Google Apps for Business."
+              "Els serveis de correu electrònic els proporciona Google Inc. a través de Google Apps for Business."
             ]
           },
           {
-            "title": "Contenido embebido de otras webs",
+            "title": "Contingut incrustat d'altres webs",
             "paragraphs": [
-              "Los artículos de Interactius pueden incluir contenido embebido (vídeos, imágenes, artículos, etc.). El contenido embebido se comporta como si hubieras visitado el sitio original. Esos sitios pueden recopilar datos sobre ti, utilizar cookies, embeber rastreo de terceros y monitorizar las interacciones, especialmente si tienes una cuenta y has iniciado sesión en ellos."
+              "Els articles d'Interactius poden incloure contingut incrustat (vídeos, imatges, articles, etc.). El contingut incrustat es comporta com si haguessis visitat el lloc original. Aquests llocs poden recopilar dades sobre tu, utilitzar galetes, incrustar seguiment de tercers i monitorar les interaccions, especialment si hi tens un compte i hi has iniciat sessió."
             ]
           },
           {
-            "title": "Redes sociales",
+            "title": "Xarxes socials",
             "paragraphs": [
-              "Interactius mantiene perfiles en las principales redes sociales. El tratamiento dentro de cada red social está limitado a lo que la propia plataforma permite para perfiles corporativos. Interactius puede informar a sus seguidores sobre actividades, presentaciones, ofertas y prestar atención al cliente personalizada."
+              "Interactius té perfils a les principals xarxes socials. El tractament dins de cada xarxa social està limitat al que la mateixa plataforma permet per als perfils corporatius. Interactius pot informar els seus seguidors sobre activitats, presentacions i ofertes, i oferir atenció al client personalitzada."
             ]
           }
         ]
       },
       {
-        "title": "Responsables fuera de la UE",
+        "title": "Responsables fora de la UE",
         "list": [
-          "Almacenamiento y encriptación: Interactius utiliza los servicios de almacenamiento encriptado de Google Inc. a través de Google Drive.",
-          "Email: los servicios de email utilizan Google Apps de Google Inc.",
-          "Redes sociales: Interactius utiliza LinkedIn, Twitter e Instagram, transfiriendo internacionalmente datos analíticos y técnicos a sus servidores."
+          "Emmagatzematge i xifratge: Interactius utilitza els serveis d'emmagatzematge xifrat de Google Inc. a través de Google Drive.",
+          "Correu electrònic: els serveis de correu utilitzen Google Apps de Google Inc.",
+          "Xarxes socials: Interactius utilitza LinkedIn, Twitter i Instagram, que transfereixen internacionalment dades analítiques i tècniques als seus servidors."
         ]
       },
       {
-        "title": "Reclamaciones ante la autoridad de control",
+        "title": "Reclamacions davant l'autoritat de control",
         "paragraphs": [
-          "Si consideras que Happy User Experiences, S.L. no trata tus datos correctamente, puedes contactar con la empresa o presentar una reclamación ante la Agencia Española de Protección de Datos."
+          "Si consideres que Happy User Experiences, S.L. no tracta les teves dades correctament, pots contactar amb l'empresa o presentar una reclamació davant l'Agència Espanyola de Protecció de Dades."
         ]
       },
       {
-        "title": "Datos del responsable",
+        "title": "Dades del responsable",
         "list": [
           "Happy User Experiences S.L.",
           "NIF: B65914848",
-          "C/ Bellavista 18, 08310 Argentona — C/ Pau Claris 100, Planta 2, 08009 Barcelona",
-          "Email: hola@interactius.com",
-          "Teléfono: 936 243 913"
+          "C/ Bellavista 18, 08310 Argentona — C/ Pau Claris 100, planta 2, 08009 Barcelona",
+          "Correu electrònic: hola@interactius.com",
+          "Telèfon: 936 243 913"
+        ]
+      },
+      {
+        "title": "Versió que preval",
+        "paragraphs": [
+          "Aquest text és una traducció de l'original en castellà. En cas de discrepància entre totes dues versions, preval la versió en castellà."
         ]
       }
     ]
   },
   "cookies": {
-    "title": "Política de Cookies",
+    "title": "Política de galetes",
     "sections": [
       {
-        "title": "¿Qué es una cookie?",
+        "title": "Què és una galeta?",
         "paragraphs": [
-          "Una cookie es un fichero inofensivo que se descarga en tu equipo al acceder a determinadas páginas web. Las cookies permiten a una web almacenar y recuperar información sobre los hábitos de navegación del usuario y el uso del equipo.",
-          "Las cookies recogen datos como: páginas visitadas, ciudad asociada a la dirección IP, número de nuevos usuarios, frecuencia y reincidencia de visitas, duración de la navegación, tipo de navegador, operador y tipo de terminal."
+          "Una galeta (cookie) és un fitxer inofensiu que es descarrega al teu equip quan accedeixes a determinades pàgines web. Les galetes permeten a un web emmagatzemar i recuperar informació sobre els hàbits de navegació de l'usuari i l'ús de l'equip.",
+          "Les galetes recullen dades com ara: pàgines visitades, ciutat associada a l'adreça IP, nombre d'usuaris nous, freqüència i reincidència de les visites, durada de la navegació, tipus de navegador, operador i tipus de terminal."
         ]
       },
       {
-        "title": "Lo que NO es una cookie",
+        "title": "El que NO és una galeta",
         "paragraphs": [
-          "No es un virus, ni un troyano, ni un gusano, ni spam, ni spyware, ni abre ventanas emergentes."
+          "No és un virus, ni un troià, ni un cuc, ni correu brossa, ni programari espia, ni obre finestres emergents."
         ]
       },
       {
-        "title": "¿Qué información almacena una cookie?",
+        "title": "Quina informació emmagatzema una galeta?",
         "paragraphs": [
-          "Las cookies no suelen almacenar información sensible como tarjetas de crédito, datos bancarios, fotografías, DNI o datos personales. Almacenan información técnica, preferencias personales y personalización de contenidos.",
-          "El servidor web no asocia la cookie a tu persona, sino a tu navegador. Si usas distintos navegadores en la misma web, el sitio no te reconocerá como la misma persona, sino como navegadores distintos."
+          "Les galetes no solen emmagatzemar informació sensible com targetes de crèdit, dades bancàries, fotografies, DNI o dades personals. Emmagatzemen informació tècnica, preferències personals i personalització de continguts.",
+          "El servidor web no associa la galeta a la teva persona, sinó al teu navegador. Si utilitzes navegadors diferents al mateix web, el lloc no et reconeixerà com la mateixa persona, sinó com a navegadors diferents."
         ]
       },
       {
-        "title": "¿Qué pasa si desactivo las cookies?",
+        "title": "Què passa si desactivo les galetes?",
         "list": [
-          "No podrás compartir contenidos en Facebook, Twitter u otras redes sociales.",
-          "La web no podrá realizar analíticas sobre visitantes y tráfico, lo que reduce su competitividad."
+          "No podràs compartir continguts a Facebook, Twitter o altres xarxes socials.",
+          "El web no podrà fer analítiques sobre els visitants i el trànsit, cosa que en redueix la competitivitat."
         ]
       },
       {
-        "title": "Tipos de cookies",
+        "title": "Tipus de galetes",
         "subsections": [
           {
-            "title": "Cookies propias",
+            "title": "Galetes pròpies",
             "paragraphs": [
-              "Son las que se envían al equipo del usuario desde un equipo o dominio gestionado por el propio editor que presta el servicio solicitado."
+              "Són les que s'envien a l'equip de l'usuari des d'un equip o domini gestionat pel mateix editor que presta el servei sol·licitat."
             ]
           },
           {
-            "title": "Cookies de terceros",
+            "title": "Galetes de tercers",
             "paragraphs": [
-              "Son las que se envían al equipo del usuario desde un equipo o dominio que no es gestionado por el editor, sino por otra entidad que trata los datos obtenidos a través de las cookies."
+              "Són les que s'envien a l'equip de l'usuari des d'un equip o domini que no gestiona l'editor, sinó una altra entitat que tracta les dades obtingudes a través de les galetes."
             ]
           }
         ]
       },
       {
-        "title": "Cookies de terceros utilizadas",
-        "intro": "Interactius comparte información anonimizada o agregada con anunciantes, patrocinadores o auditores para mejorar los servicios. El sitio mide el tráfico mediante soluciones que pueden emplear cookies o web beacons. Actualmente:",
+        "title": "Galetes de tercers utilitzades",
+        "intro": "Interactius comparteix informació anonimitzada o agregada amb anunciants, patrocinadors o auditors per millorar els serveis. El lloc mesura el trànsit mitjançant solucions que poden fer servir galetes o web beacons. Actualment:",
         "list": [
-          "Google Analytics — informes estadísticos sobre tráfico, audiencia total y audiencia por campaña.",
-          "Hotjar — informes estadísticos y vídeos de uso, páginas visitadas, tiempo de navegación y datos del navegador.",
-          "Cookies de redes sociales: LinkedIn, Twitter, Instagram (según sus respectivas políticas).",
-          "Google Maps (según su política de privacidad y cookies)."
+          "Google Analytics — informes estadístics sobre el trànsit, l'audiència total i l'audiència per campanya.",
+          "Hotjar — informes estadístics i vídeos d'ús, pàgines visitades, temps de navegació i dades del navegador.",
+          "Galetes de xarxes socials: LinkedIn, Twitter i Instagram (segons les seves polítiques respectives).",
+          "Google Maps (segons la seva política de privacitat i galetes)."
         ]
       },
       {
-        "title": "¿Cómo se gestionan las cookies?",
-        "intro": "Las cookies son ficheros de texto normales que pueden visualizarse con la mayoría de editores. Cada navegador permite gestionarlas:",
+        "title": "Com es gestionen les galetes?",
+        "intro": "Les galetes són fitxers de text normals que es poden visualitzar amb la majoria d'editors. Cada navegador permet gestionar-les:",
         "list": [
           "Firefox: support.mozilla.org/es/kb/cookies-informacion-que-los-sitios-web-guardan-en-tu-ordenador",
           "Chrome: support.google.com/chrome/answer/95647",
-          "Safari: support.apple.com/es-es/guide/safari/sfri11471/mac",
+          "Safari: support.apple.com/ca-es/guide/safari/sfri11471/mac",
           "Opera: help.opera.com/Windows/12.00/es-ES/cookies.html"
         ]
       },
       {
-        "title": "Notas adicionales",
+        "title": "Notes addicionals",
         "list": [
-          "La web no se hace responsable del contenido ni de la veracidad de las políticas de privacidad de los terceros incluidos en esta política.",
-          "Los navegadores son los encargados de almacenar las cookies; los usuarios ejercen el derecho de eliminación o desactivación a través de ellos.",
-          "La web no puede garantizar la correcta o incorrecta manipulación de las cookies por parte de los navegadores.",
-          "En algunos casos es necesario instalar cookies para que el navegador recuerde la decisión de no aceptarlas.",
-          "Google Analytics almacena cookies en servidores de EE.UU. y se compromete a no compartirlas con terceros, salvo cuando sea necesario para el funcionamiento del sistema o cuando la ley lo exija."
+          "El web no es fa responsable del contingut ni de la veracitat de les polítiques de privacitat dels tercers inclosos en aquesta política.",
+          "Els navegadors són els encarregats d'emmagatzemar les galetes; els usuaris exerceixen el dret d'eliminació o desactivació a través d'aquests navegadors.",
+          "El web no pot garantir la manipulació correcta o incorrecta de les galetes per part dels navegadors.",
+          "En alguns casos cal instal·lar galetes perquè el navegador recordi la decisió de no acceptar-les.",
+          "Google Analytics emmagatzema galetes en servidors dels EUA i es compromet a no compartir-les amb tercers, excepte quan sigui necessari per al funcionament del sistema o quan la llei ho exigeixi."
         ]
       },
       {
-        "title": "Gestionar tus preferencias",
+        "title": "Gestionar les teves preferències",
         "paragraphs": [
-          "Puedes aceptar, rechazar o personalizar tu consentimiento desde el panel de preferencias de cookies disponible en el footer de cualquier página."
+          "Pots acceptar, rebutjar o personalitzar el teu consentiment des del tauler de preferències de galetes disponible al peu de qualsevol pàgina."
+        ]
+      },
+      {
+        "title": "Versió que preval",
+        "paragraphs": [
+          "Aquest text és una traducció de l'original en castellà. En cas de discrepància entre totes dues versions, preval la versió en castellà."
         ]
       }
     ]
   },
   "terminos": {
-    "title": "Términos y condiciones",
+    "title": "Termes i condicions",
     "sections": [
       {
-        "title": "Responsabilidad legal del contenido",
+        "title": "Responsabilitat legal del contingut",
         "paragraphs": [
-          "Interactius.com publica contenido informativo que puede no reflejar la legislación o la jurisprudencia actuales. Los artículos no sustituyen al asesoramiento legal y los usuarios deben buscar consejo profesional antes de aplicar la información a situaciones concretas."
+          "Interactius.com publica contingut informatiu que pot no reflectir la legislació o la jurisprudència actuals. Els articles no substitueixen l'assessorament legal i els usuaris han de demanar consell professional abans d'aplicar la informació a situacions concretes."
         ]
       },
       {
-        "title": "Derechos de propiedad intelectual e industrial",
+        "title": "Drets de propietat intel·lectual i industrial",
         "paragraphs": [
-          "La empresa no concede ningún derecho de propiedad intelectual sobre el portal ni sobre sus componentes. Se prohíbe a los usuarios reproducir, transformar, distribuir o explotar los contenidos por cualquier medio, salvo en los casos legalmente permitidos o autorizados.",
-          "Todo el contenido de la web (incluidos textos, imágenes, diseños, software, material audiovisual y gráficos) está protegido por marcas, derechos de autor y demás derechos legales conforme a la legislación española y a los tratados internacionales aplicables."
+          "L'empresa no concedeix cap dret de propietat intel·lectual sobre el portal ni sobre els seus components. Es prohibeix als usuaris reproduir, transformar, distribuir o explotar els continguts per qualsevol mitjà, excepte en els casos legalment permesos o autoritzats.",
+          "Tot el contingut del web (inclosos textos, imatges, dissenys, programari, material audiovisual i gràfics) està protegit per marques, drets d'autor i altres drets legals d'acord amb la legislació espanyola i els tractats internacionals aplicables."
         ],
         "subsections": [
           {
-            "title": "Notificación de infracciones",
-            "intro": "Los usuarios o terceros que reclamen una violación de derechos de propiedad intelectual deben notificarlo a Interactius con:",
+            "title": "Notificació d'infraccions",
+            "intro": "Els usuaris o tercers que reclamin una vulneració de drets de propietat intel·lectual ho han de notificar a Interactius amb:",
             "list": [
-              "Datos personales del titular del derecho.",
-              "Localización y descripción del contenido protegido.",
-              "Prueba de los derechos de propiedad intelectual.",
-              "Declaración de responsabilidad sobre la veracidad de la información."
+              "Dades personals del titular del dret.",
+              "Localització i descripció del contingut protegit.",
+              "Prova dels drets de propietat intel·lectual.",
+              "Declaració de responsabilitat sobre la veracitat de la informació."
             ]
           }
         ]
       },
       {
-        "title": "Marco regulatorio y resolución de conflictos",
+        "title": "Marc regulador i resolució de conflictes",
         "paragraphs": [
-          "Estos términos se rigen por la legislación española. Los consumidores pueden acudir al Sistema Arbitral de Consumo para la resolución de disputas, salvo aquellas que requieran licencia profesional.",
-          "Los consumidores en la UE pueden utilizar la plataforma europea de resolución de litigios en línea: http://ec.europa.eu/consumers/odr/",
-          "Los usuarios no consumidores aceptan someterse a la jurisdicción de los tribunales de Madrid."
+          "Aquests termes es regeixen per la legislació espanyola. Els consumidors poden acudir al Sistema Arbitral de Consum per a la resolució de disputes, excepte les que requereixin llicència professional.",
+          "Els consumidors de la UE poden utilitzar la plataforma europea de resolució de litigis en línia: http://ec.europa.eu/consumers/odr/",
+          "Els usuaris no consumidors accepten sotmetre's a la jurisdicció dels tribunals de Madrid."
         ]
       },
       {
-        "title": "Expectativas del usuario",
-        "intro": "El acceso a Interactius implica la aceptación de estos términos. El usuario se compromete a un uso lícito respetando la buena fe y el orden público. Quedan prohibidas, entre otras, las siguientes conductas:",
+        "title": "Expectatives de l'usuari",
+        "intro": "L'accés a Interactius implica l'acceptació d'aquests termes. L'usuari es compromet a fer-ne un ús lícit, respectant la bona fe i l'ordre públic. Queden prohibides, entre d'altres, les conductes següents:",
         "list": [
-          "Reproducir, distribuir o modificar el contenido sin autorización.",
-          "Vulnerar los derechos del proveedor de servicios o de terceros.",
-          "Utilizar el contenido con fines comerciales o publicitarios."
+          "Reproduir, distribuir o modificar el contingut sense autorització.",
+          "Vulnerar els drets del proveïdor de serveis o de tercers.",
+          "Utilitzar el contingut amb finalitats comercials o publicitàries."
         ]
       },
       {
-        "title": "Enlaces externos",
+        "title": "Enllaços externs",
         "paragraphs": [
-          "Interactius incluye enlaces a webs de terceros pero no asume responsabilidad por su contenido ni por sus consecuencias. El establecimiento de enlaces técnicos hacia Interactius requiere autorización previa por escrito. La existencia del enlace no implica relación o aprobación entre las partes."
+          "Interactius inclou enllaços a webs de tercers, però no assumeix cap responsabilitat pel seu contingut ni per les seves conseqüències. Establir enllaços tècnics cap a Interactius requereix autorització prèvia per escrit. L'existència de l'enllaç no implica cap relació ni aprovació entre les parts."
         ]
       },
       {
-        "title": "Limitación de responsabilidad",
-        "intro": "Interactius no ofrece garantías ni asume responsabilidad por daños derivados de:",
+        "title": "Limitació de responsabilitat",
+        "intro": "Interactius no ofereix garanties ni assumeix responsabilitat pels danys derivats de:",
         "list": [
-          "Indisponibilidad o mal funcionamiento de la web.",
-          "Virus o programas maliciosos.",
-          "Uso ilícito, negligente o fraudulento.",
-          "Defectos de servicios de terceros."
+          "La indisponibilitat o el mal funcionament del web.",
+          "Virus o programes maliciosos.",
+          "Un ús il·lícit, negligent o fraudulent.",
+          "Defectes de serveis de tercers."
         ]
       },
       {
-        "title": "Plataforma europea de resolución de litigios",
+        "title": "Plataforma europea de resolució de litigis",
         "paragraphs": [
-          "Los consumidores pueden acceder a la plataforma de la Comisión Europea en http://ec.europa.eu/consumers/odr/"
+          "Els consumidors poden accedir a la plataforma de la Comissió Europea a http://ec.europa.eu/consumers/odr/"
         ]
       },
       {
-        "title": "Ley aplicable y jurisdicción",
+        "title": "Llei aplicable i jurisdicció",
         "paragraphs": [
-          "La legislación y jurisdicción españolas rigen todas las relaciones de los usuarios con Interactius."
+          "La legislació i la jurisdicció espanyoles regeixen totes les relacions dels usuaris amb Interactius."
         ]
       },
       {
-        "title": "Titularidad del sitio",
+        "title": "Titularitat del lloc",
         "paragraphs": [
-          "Happy User Experiences, S.L. (CIF B65914848), con domicilio en Calle Pau Claris 100, 2ª planta, 08009 Barcelona (España), es la titular de esta web y de los dominios asociados."
+          "Happy User Experiences, S.L. (CIF B65914848), amb domicili al carrer Pau Claris 100, 2a planta, 08009 Barcelona (Espanya), és la titular d'aquest web i dels dominis associats."
         ]
       },
       {
-        "title": "Contacto",
+        "title": "Contacte",
         "paragraphs": [
-          "Para cualquier consulta puedes escribirnos a hola@interactius.com o utilizar el formulario de contacto del sitio."
+          "Per a qualsevol consulta, pots escriure'ns a hola@interactius.com o utilitzar el formulari de contacte del lloc."
         ]
       },
       {
-        "title": "Consentimiento y aceptación",
+        "title": "Consentiment i acceptació",
         "paragraphs": [
-          "El usuario reconoce y acepta las condiciones de protección de datos personales y su tratamiento por parte de Interactius según se describen en la política de privacidad."
+          "L'usuari reconeix i accepta les condicions de protecció de dades personals i el seu tractament per part d'Interactius tal com es descriuen a la política de privacitat."
         ]
       },
       {
-        "title": "Email comercial",
+        "title": "Correu electrònic comercial",
         "paragraphs": [
-          "Interactius rechaza las prácticas de SPAM. El envío de correos comerciales requiere autorización previa o consentimiento explícito a través de los formularios del sitio."
+          "Interactius rebutja les pràctiques de correu brossa (SPAM). L'enviament de correus comercials requereix autorització prèvia o consentiment explícit a través dels formularis del lloc."
+        ]
+      },
+      {
+        "title": "Versió que preval",
+        "paragraphs": [
+          "Aquest text és una traducció de l'original en castellà. En cas de discrepància entre totes dues versions, preval la versió en castellà."
         ]
       }
     ]
