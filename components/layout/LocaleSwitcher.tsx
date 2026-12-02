@@ -16,6 +16,7 @@ import {
   type IntlHref,
 } from '@/lib/i18n/article-href'
 import { parseParentOrSubSlug } from '@/lib/miradas/i18n-routing'
+import type { ArticleSlugMap } from '@/lib/content/miradas'
 
 /**
  * LocaleSwitcher — 3 botones ES / CA / EN en línea.
@@ -25,10 +26,19 @@ import { parseParentOrSubSlug } from '@/lib/miradas/i18n-routing'
  * El segmento `parentOrSub` cambia por idioma, así que no podemos pasar el
  * pathname tal cual a Link con `locale={target}` — necesitamos relocalizar.
  *
+ * El slug del artículo también puede cambiar por idioma (`localizedSlug`):
+ * `articleSlugs` (calculado en el servidor por el layout) da el del destino.
+ *
  * Para el resto de rutas (estáticas o sin slug localizado), `usePathname()`
  * devuelve el path canónico que `Link` traduce automáticamente.
  */
-export function LocaleSwitcher({ className }: { className?: string }) {
+export function LocaleSwitcher({
+  className,
+  articleSlugs = {},
+}: {
+  className?: string
+  articleSlugs?: ArticleSlugMap
+}) {
   const pathname = usePathname()
   const params = useParams()
   const currentLocale = (params.locale as Locale) ?? 'es'
@@ -45,7 +55,8 @@ export function LocaleSwitcher({ className }: { className?: string }) {
       const parsed = parseParentOrSubSlug(parentOrSub, currentLocale)
       if (parsed) {
         if (slug && parsed.kind === 'sub') {
-          return articleHref(parsed.canonical, slug, target)
+          const targetSlug = articleSlugs[`${parsed.canonical}:${slug}`]?.[target] ?? slug
+          return articleHref(parsed.canonical, targetSlug, target)
         }
         if (parsed.kind === 'sub') {
           return subListingHref(parsed.canonical, target)
