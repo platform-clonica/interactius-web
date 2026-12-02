@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next'
-import { IBM_Plex_Serif, IBM_Plex_Mono } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import { NextIntlClientProvider } from 'next-intl'
 import { getMessages, getTranslations } from 'next-intl/server'
@@ -10,29 +9,9 @@ import { LOCALES, type Locale } from '@/lib/i18n/config'
 import { GridOverlay } from '@/components/dev/GridOverlay'
 import { PageCurtain } from '@/components/layout/PageCurtain'
 import { GA4Script } from '@/components/analytics/GA4Script'
+import { ibmPlexMono, ibmPlexSerif } from '@/lib/fonts/plex'
 
 import '../globals.css'
-
-/* ==========================================================================
-   Fonts — IBM Plex Serif + IBM Plex Mono via next/font/google
-   ========================================================================== */
-
-const ibmPlexSerif = IBM_Plex_Serif({
-  subsets: ['latin', 'latin-ext'],
-  weight: ['300', '400'],
-  style: ['normal', 'italic'],
-  variable: '--font-ibm-plex-serif',
-  display: 'swap',
-  preload: true,
-})
-
-const ibmPlexMono = IBM_Plex_Mono({
-  subsets: ['latin', 'latin-ext'],
-  weight: ['400', '500', '600'],
-  variable: '--font-ibm-plex-mono',
-  display: 'swap',
-  preload: true,
-})
 
 /* ==========================================================================
    Static params
